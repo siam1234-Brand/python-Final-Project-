@@ -30,7 +30,7 @@ The final model is a random forest. It predicts graduates best (F1 0.846) and ha
 
 ## Run it
 
-[Open the notebook in Google Colab](https://colab.research.google.com/github/siam1234-Brand/python-Final-Project-/blob/main/Student_Dropout/Student_Dropout.ipynb) and choose **Runtime > Restart and run all**. The dataset downloads by itself, and a full run takes about 2 to 3 minutes on a free CPU.
+[Open the notebook in Google Colab](https://colab.research.google.com/github/siam1234-Brand/student-dropout-prediction/blob/main/Student_Dropout/Student_Dropout.ipynb) and choose **Runtime > Restart and run all**. The dataset downloads by itself, and a full run takes about 2 to 3 minutes on a free CPU.
 
 ## Contents
 
